@@ -17,30 +17,39 @@
 
 ## ✨ 效果预览（Preview）
 
-### 🎬 实机演示视频
-<!-- 把你的 NVIDIA 录屏 .mp4 直接拖到这里，替换掉这一行即可自动生成高清播放器！ -->
 
 ### 🖼️ 界面截图展示
+<img width="1280" height="683" alt="c2d83822767abcd0b797cfb5337741ba" src="https://github.com/user-attachments/assets/ab249b3e-2ab9-4a19-bcd0-f0c6ea9ad205" />
+<img width="1280" height="683" alt="2e55f956f27ce9e29c1ae92ffed940bf" src="https://github.com/user-attachments/assets/9f3807b5-f5ed-4178-9718-0f3a8521d154" />
+<img width="1280" height="656" alt="image" src="https://github.com/user-attachments/assets/50d18c95-dc18-426e-9b88-aefff8851ebf" />
 
-#### 1. 新建对话主页（4K 动态铁笼酒柜 + 梵·醺儿摇摆舞）
-<!-- 把主页截图拖到这里 -->
+
+
+#### 1. 新建对话主页
+<img width="2546" height="1316" alt="动画" src="https://github.com/user-attachments/assets/acbee87c-3284-4af8-bc77-e64c59b4699a" />
+
 
 #### 2. 主题一：酒鬼女神的酒诡 · 桌面俯视
-<!-- 把桌面俯视版截图拖到这里 -->
+<img width="1280" height="656" alt="image" src="https://github.com/user-attachments/assets/c12da1bd-6531-4f47-a6cb-fc8aa9d0e3ef" />
+
 
 #### 3. 主题二：酒鬼女神的酒诡 · 吧台视角
-<!-- 把吧台视角版截图拖到这里 -->
+<img width="1280" height="652" alt="image" src="https://github.com/user-attachments/assets/2f38726c-120b-4266-b911-f033764d36b4" />
+
+
 
 ---
 
 ## 🍸 内置双主题预设对比
 
 同一个插件内含 **2 套独立深色主题预设**，可在 Antigravity 主题列表中随时一键切换：
+<img width="1280" height="685" alt="image" src="https://github.com/user-attachments/assets/383d7357-8c6c-4583-a19b-125b4616be3a" />
+
 
 | 特性 | 桌面俯视版（`酒鬼女神的酒诡 · 桌面俯视`） | 吧台视角版（`酒鬼女神的酒诡 · 吧台视角`） |
 | :--- | :--- | :--- |
-| **新建对话主页** | 4K 动态铁笼粉光酒柜 + 梵·醺儿摇摆舞（`home-bar.webp`） | 同左 |
-| **聊天主背景** | 原生 2K 整板深红木吧台俯视图（全官方素材道具：恶魔酒、紫方酒瓶、八芒星金钥匙、白玫瑰立体十字钥匙、俯视恶魔兔娃娃、正反双面筹码、官方卡背、冰锥、火焰打火机、白色融蜡蜡烛） | 原生 2K 正面哥特酒吧吧台视角（左侧梵·醺儿立绘、主页同款吧台摆饰、右侧官方 `FEMME 64/108 \| YOU 20/44` 醉酒计分板与 3 杯粉酒） |
+| **新建对话主页** | 动态铁笼粉光酒柜 + 梵·醺儿摇摆舞（`home-bar.webp`） | 同左 |
+| **聊天主背景** | 整板深红木吧台俯视图（全官方素材道具：恶魔酒、紫方酒瓶、八芒星金钥匙、白玫瑰立体十字钥匙、俯视恶魔兔娃娃、正反双面筹码、官方卡背、冰锥、火焰打火机、白色融蜡蜡烛） | 正面哥特酒吧吧台视角（左侧梵·醺儿立绘、主页同款吧台摆饰、右侧官方 `FEMME 64/108 \| YOU 20/44` 醉酒计分板与 3 杯粉酒） |
 | **对话栏样式** | 官方深紫绒布桌垫质感 + 输入框上方蠕动梵动画 | 官方撕裂缺口半透明烟雾对话框 + 输入框上方蠕动梵动画 |
 | **配色与代码高亮** | 深紫黑酒吧基调 + 霓虹粉主色 + 高对比度护眼语法高亮 | 同左 |
 
