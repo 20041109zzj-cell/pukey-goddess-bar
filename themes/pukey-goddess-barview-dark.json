@@ -1,0 +1,62 @@
+{
+  "id": "pukey-goddess-barview-dark",
+  "label": "酒鬼女神的酒诡 · 吧台视角",
+  "mode": "dark",
+  "seeds": {
+    "background": "#160D17",
+    "foreground": "#F7EEF5",
+    "primary": "#F04E98",
+    "primaryForeground": "#190914",
+    "codeForeground": "#F7A6D4",
+    "sidebar": "#100812",
+    "sidebarStrong": "#0A050C",
+    "card": "#231426",
+    "cardStrong": "#2D1931",
+    "homeGlow": "#F058B852",
+    "border": "#F070B824",
+    "borderStrong": "#F070B852",
+    "cardBorder": "#F04E983D",
+    "cardBorderStrong": "#F04E9875",
+    "link": "#FF75BA",
+    "success": "#6AD6A8",
+    "warning": "#F2BE5C",
+    "error": "#FF6384"
+  },
+  "syntax": {
+    "comment": "#99829C",
+    "punctuation": "#BFAAC2",
+    "property": "#B99BFF",
+    "deleted": "#FF6384",
+    "inserted": "#6AD6A8",
+    "tag": "#FF75BA",
+    "constant": "#F2BE5C",
+    "number": "#F59E7B",
+    "string": "#82DBB5",
+    "attrName": "#DF9CFF",
+    "builtin": "#7EC8F2",
+    "operator": "#F08CC6",
+    "variable": "#F5EAF3",
+    "attrValue": "#82DBB5",
+    "keyword": "#F04E98",
+    "function": "#F2BE5C",
+    "className": "#CFA6FF",
+    "regex": "#FF8AB8"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-bar.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-bar-frontview.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/chat-bar-column-dialogue.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
