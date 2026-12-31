@@ -18,23 +18,17 @@
 ## ✨ 效果预览（Preview）
 
 
-### 🖼️ 界面截图展示
-<img width="1280" height="683" alt="c2d83822767abcd0b797cfb5337741ba" src="https://github.com/user-attachments/assets/ab249b3e-2ab9-4a19-bcd0-f0c6ea9ad205" />
-<img width="1280" height="683" alt="2e55f956f27ce9e29c1ae92ffed940bf" src="https://github.com/user-attachments/assets/9f3807b5-f5ed-4178-9718-0f3a8521d154" />
-<img width="1280" height="656" alt="image" src="https://github.com/user-attachments/assets/50d18c95-dc18-426e-9b88-aefff8851ebf" />
-
-
-
 #### 1. 新建对话主页
 <img width="2546" height="1316" alt="动画" src="https://github.com/user-attachments/assets/acbee87c-3284-4af8-bc77-e64c59b4699a" />
 
 
 #### 2. 主题一：酒鬼女神的酒诡 · 桌面俯视
-<img width="1280" height="656" alt="image" src="https://github.com/user-attachments/assets/c12da1bd-6531-4f47-a6cb-fc8aa9d0e3ef" />
+<img width="2546" height="1316" alt="桌面1" src="https://github.com/user-attachments/assets/741e669f-6c93-48b2-a5e1-86088ccded4d" />
+
 
 
 #### 3. 主题二：酒鬼女神的酒诡 · 吧台视角
-<img width="1280" height="652" alt="image" src="https://github.com/user-attachments/assets/2f38726c-120b-4266-b911-f033764d36b4" />
+<img width="2546" height="1316" alt="桌面2" src="https://github.com/user-attachments/assets/5aacde57-5f24-4ec8-a37f-47523fde1d88" />
 
 
 
@@ -87,4 +81,4 @@ pukey-goddess-bar/
 
 ## 🙏 声明与鸣谢
 
-- 本主题为同人爱好自制皮肤，角色与道具灵感源自游戏 **《酒鬼女神的酒诡》（PUKEY GODDESS SHOT TRICK）**，相关游戏美术版权归原作者所有，仅供个人学习与交流分享，请勿用于商业用途。
+- 本主题为个人同人爱好自制，角色与道具灵感源自游戏 **《酒鬼女神的酒诡》（PUKEY GODDESS SHOT TRICK）**，相关游戏美术版权归原作者所有，仅供个人学习与交流分享，请勿用于商业用途。
