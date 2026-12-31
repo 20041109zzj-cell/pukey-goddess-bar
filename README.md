@@ -31,7 +31,7 @@
 <img width="2546" height="1316" alt="桌面2" src="https://github.com/user-attachments/assets/5aacde57-5f24-4ec8-a37f-47523fde1d88" />
 
 
-warning:该主题不包含左下角挂件，挂件原项目为：antigravity-observer  地址：https://github.com/yunjuanyunshu114-byte/antigravity-observer
+
 ---
 
 ## 🍸 内置双主题预设对比
@@ -48,6 +48,8 @@ warning:该主题不包含左下角挂件，挂件原项目为：antigravity-obs
 | **对话栏样式** | 官方深紫绒布桌垫质感 + 输入框上方蠕动梵动画 | 官方撕裂缺口半透明烟雾对话框 + 输入框上方蠕动梵动画 |
 | **配色与代码高亮** | 深紫黑酒吧基调 + 霓虹粉主色 + 高对比度护眼语法高亮 | 同左 |
 
+
+-warning:该主题不包含左下角挂件，挂件原项目为：antigravity-observer  地址：https://github.com/yunjuanyunshu114-byte/antigravity-observer
 ---
 
 ## 📦 安装方式
