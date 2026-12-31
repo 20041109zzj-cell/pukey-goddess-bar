@@ -49,8 +49,9 @@
 | **配色与代码高亮** | 深紫黑酒吧基调 + 霓虹粉主色 + 高对比度护眼语法高亮 | 同左 |
 
 
-- Warning:该主题不包含左下角挂件，挂件原项目为：antigravity-observer  
-地址：https://github.com/yunjuanyunshu114-byte/antigravity-observer
+
+
+- Warning:该主题不包含左下角挂件，挂件原项目为：antigravity-observer  地址：https://github.com/yunjuanyunshu114-byte/antigravity-observer
 ---
 
 ## 📦 安装方式
