@@ -1,41 +1,81 @@
-# 酒鬼女神的酒诡 · Antigravity Theme Plugin
+<div align="center">
 
-以 **《酒鬼女神的酒诡》（PUKEY GODDESS SHOT TRICK）** 为灵感打造的 Antigravity 深色哥特酒吧主题插件，内置**两套可自由切换的主题预设**：
+<img src="assets/logo.png" width="96" alt="酒鬼女神的酒诡 Logo" />
 
-## 内置主题预设
+# 🍷 酒鬼女神的酒诡 · Antigravity Theme Plugin
 
-1. **酒鬼女神的酒诡 · 桌面俯视**（`pukey-goddess-dark`）
-   - **主页**：4K 动态铁笼粉光酒柜 + 梵·醺儿摇摆舞动画（`home-bar.webp`）
-   - **聊天背景**：原生 2K 整板深红木吧台俯视图，全官方素材还原（恶魔酒、紫方酒瓶、八芒星金钥匙、白玫瑰十字钥匙、俯视恶魔兔娃娃、正反双面筹码、官方卡背、冰锥、打火机、白色融蜡蜡烛）
-   - **对话栏**：官方绒布桌垫质感 + 输入框上方蠕动梵动画
+**以《酒鬼女神的酒诡》（PUKEY GODDESS SHOT TRICK）为灵感的 Antigravity 深色哥特酒吧双视角主题插件**
 
-2. **酒鬼女神的酒诡 · 吧台视角**（`pukey-goddess-barview-dark`）
-   - **主页**：4K 动态铁笼粉光酒柜 + 梵·醺儿摇摆舞动画（`home-bar.webp`）
-   - **聊天背景**：原生 2K 正面哥特吧台视角（左侧梵·醺儿立绘、主页同款吧台摆饰、右侧官方醉酒计分板 `FEMME 64/108 | YOU 20/44` 与 3 杯粉酒）
-   - **对话栏**：官方撕裂缺口半透明烟雾对话框 + 输入框上方蠕动梵动画
+![Antigravity Theme](https://img.shields.io/badge/Antigravity-Theme%20Plugin-F04E98?style=flat-square)
+![Mode](https://img.shields.io/badge/Mode-Dark-160D17?style=flat-square)
+![Presets](https://img.shields.io/badge/Presets-2%20Switchable%20Views-B99BFF?style=flat-square)
+![Resolution](https://img.shields.io/badge/Assets-4K%20Home%20%2F%202K%20Chat-FF75BA?style=flat-square)
 
-## 安装方式（直接装进 Antigravity）
+</div>
 
-1. 下载本仓库（或 Release 中的 `pukey-goddess-bar-v1.0.0.zip` 解压），得到 `pukey-goddess-bar` 文件夹。
-2. 将整个 `pukey-goddess-bar` 文件夹放到 Antigravity 全局插件目录：
+---
+
+## ✨ 效果预览（Preview）
+
+### 🎬 实机演示视频
+<!-- 把你的 NVIDIA 录屏 .mp4 直接拖到这里，替换掉这一行即可自动生成高清播放器！ -->
+
+### 🖼️ 界面截图展示
+
+#### 1. 新建对话主页（4K 动态铁笼酒柜 + 梵·醺儿摇摆舞）
+<!-- 把主页截图拖到这里 -->
+
+#### 2. 主题一：酒鬼女神的酒诡 · 桌面俯视
+<!-- 把桌面俯视版截图拖到这里 -->
+
+#### 3. 主题二：酒鬼女神的酒诡 · 吧台视角
+<!-- 把吧台视角版截图拖到这里 -->
+
+---
+
+## 🍸 内置双主题预设对比
+
+同一个插件内含 **2 套独立深色主题预设**，可在 Antigravity 主题列表中随时一键切换：
+
+| 特性 | 桌面俯视版（`酒鬼女神的酒诡 · 桌面俯视`） | 吧台视角版（`酒鬼女神的酒诡 · 吧台视角`） |
+| :--- | :--- | :--- |
+| **新建对话主页** | 4K 动态铁笼粉光酒柜 + 梵·醺儿摇摆舞（`home-bar.webp`） | 同左 |
+| **聊天主背景** | 原生 2K 整板深红木吧台俯视图（全官方素材道具：恶魔酒、紫方酒瓶、八芒星金钥匙、白玫瑰立体十字钥匙、俯视恶魔兔娃娃、正反双面筹码、官方卡背、冰锥、火焰打火机、白色融蜡蜡烛） | 原生 2K 正面哥特酒吧吧台视角（左侧梵·醺儿立绘、主页同款吧台摆饰、右侧官方 `FEMME 64/108 \| YOU 20/44` 醉酒计分板与 3 杯粉酒） |
+| **对话栏样式** | 官方深紫绒布桌垫质感 + 输入框上方蠕动梵动画 | 官方撕裂缺口半透明烟雾对话框 + 输入框上方蠕动梵动画 |
+| **配色与代码高亮** | 深紫黑酒吧基调 + 霓虹粉主色 + 高对比度护眼语法高亮 | 同左 |
+
+---
+
+## 📦 安装方式
+
+1. 点击本仓库右侧 **Releases** 下载 `pukey-goddess-bar-v1.0.0.zip` 并解压（或直接点击绿色 `Code → Download ZIP` 解压），得到 `pukey-goddess-bar` 文件夹。
+2. 将整个 `pukey-goddess-bar` 文件夹放入 Antigravity 全局插件目录：
    - **Windows**：`%USERPROFILE%\.gemini\config\plugins\pukey-goddess-bar`
    - **macOS / Linux**：`~/.gemini/config/plugins/pukey-goddess-bar`
-3. 重启或刷新 Antigravity，在 **Plugins / Customizations** 中启用 **酒鬼女神的酒诡**，即可在主题列表的深色主题中自由切换 **桌面俯视** 与 **吧台视角**！
+3. 重启或刷新 Antigravity，在 **Plugins / Customizations** 中启用 **酒鬼女神的酒诡**，即可在深色主题列表里自由切换 **桌面俯视** 与 **吧台视角**！
 
-## 目录结构
+---
+
+## 📂 目录结构
 
 ```text
 pukey-goddess-bar/
 ├── plugin.json
 ├── README.md
 ├── themes/
-│   ├── pukey-goddess-dark.json
-│   └── pukey-goddess-barview-dark.json
+│   ├── pukey-goddess-dark.json           # 桌面俯视版
+│   └── pukey-goddess-barview-dark.json   # 吧台视角版
 └── assets/
-    ├── logo.png
-    ├── home-bar.webp
-    ├── chat-bar-topdown.webp
-    ├── chat-bar-frontview.webp
-    ├── chat-bar-column.svg
-    └── chat-bar-column-dialogue.svg
+    ├── logo.png                          # 插件图标
+    ├── home-bar.webp                     # 4K 动态主页壁纸
+    ├── chat-bar-topdown.webp             # 2K 桌面俯视壁纸
+    ├── chat-bar-frontview.webp           # 2K 吧台视角壁纸
+    ├── chat-bar-column.svg               # 绒布桌垫 + 蠕动梵对话栏
+    └── chat-bar-column-dialogue.svg      # 半透明官方撕边对话框 + 蠕动梵对话栏
 ```
+
+---
+
+## 🙏 声明与鸣谢
+
+- 本主题为同人爱好自制皮肤，角色与道具灵感源自游戏 **《酒鬼女神的酒诡》（PUKEY GODDESS SHOT TRICK）**，相关游戏美术版权归原作者所有，仅供个人学习与交流分享，请勿用于商业用途。
