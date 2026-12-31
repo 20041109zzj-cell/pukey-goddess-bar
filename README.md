@@ -37,7 +37,8 @@
 ## 🍸 内置双主题预设对比
 
 同一个插件内含 **2 套独立深色主题预设**，可在 Antigravity 主题列表中随时一键切换：
-<img width="1280" height="685" alt="image" src="https://github.com/user-attachments/assets/383d7357-8c6c-4583-a19b-125b4616be3a" />
+<img width="1280" height="683" alt="image" src="https://github.com/user-attachments/assets/0094d4bd-3413-4ba7-b6ba-0d62ad111658" />
+
 
 
 | 特性 | 桌面俯视版（`酒鬼女神的酒诡 · 桌面俯视`） | 吧台视角版（`酒鬼女神的酒诡 · 吧台视角`） |
