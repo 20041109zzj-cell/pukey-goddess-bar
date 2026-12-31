@@ -31,7 +31,7 @@
 <img width="2546" height="1316" alt="桌面2" src="https://github.com/user-attachments/assets/5aacde57-5f24-4ec8-a37f-47523fde1d88" />
 
 
-
+warning:该主题不包含左下角挂件，挂件原项目为：antigravity-observer  地址：https://github.com/yunjuanyunshu114-byte/antigravity-observer
 ---
 
 ## 🍸 内置双主题预设对比
